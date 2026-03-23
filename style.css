@@ -1,0 +1,27 @@
+.banner {
+  color: white;
+  text-align: center;
+  padding: 150px 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.container {
+  width: 700px;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  background-image: linear-gradient(rgba(255, 255, 255, 0) 50%, #b3e5fc 50%);
+  transition: background 0.3s ease;
+}
+
+a:hover {
+  background-image: linear-gradient(rgba(255, 255, 255, 0) 50%, #81d4fa 50%);
+}
+
+@media(max-width: 992px) { .container { width: 700px; } }
+@media(max-width: 768px) { .container { width: 500px; } }
+@media(max-width: 576px) { .container { width: 100%; padding: 0 20px; } }
